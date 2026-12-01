@@ -1,4 +1,4 @@
-![Krakend logo](https://raw.githubusercontent.com/devopsfaith/krakend.io/master/images/logo.png)
+<p align="center"><a href="https://hub.docker.com/_/krakend"><img src=".github/assets/banner.png" alt="KrakenD Community Edition on Docker: the official image" width="100%" /></a></p>
 
 # Official Docker image for KrakenD API Gateway
 [Source code](https://github.com/krakend/docker-library)
